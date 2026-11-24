@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+build/
+dist/
+Extra_Hands/
+*.zip
+*.7z
+*.rar
+settings.json
+settings.json.backup
+*.log
