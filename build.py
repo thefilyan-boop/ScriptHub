@@ -91,7 +91,7 @@ def clean_build():
     
     # Удаляем все .spec файлы кроме нашего
     for f in Path('.').glob('*.spec'):
-        if f.name != 'ExtraHands.spec':
+        if f.name != 'Settings.spec':
             f.unlink()
             print_success(f"Удален файл: {f}")
     
